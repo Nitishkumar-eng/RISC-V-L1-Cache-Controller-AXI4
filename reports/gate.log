@@ -1,0 +1,20 @@
+VCD info: dumpfile build/edge.vcd opened for output.
+cycle 270 GPIO[0]=02ff0201
+cycle 320 GPIO[1]=808021e1
+cycle 370 GPIO[2]=7f6bc180
+cycle 420 GPIO[3]=493adebb
+cycle 468 GPIO[4]=80fb757f
+cycle 516 GPIO[5]=80c53019
+cycle 564 GPIO[6]=80ef7f7f
+cycle 612 GPIO[7]=dee209fa
+cycle 762 GPIO[8]=07fe0500
+cycle 810 GPIO[9]=7f805280
+cycle 858 GPIO[10]=7fe022a6
+cycle 906 GPIO[11]=19fb07f7
+cycle 954 GPIO[12]=55f111d9
+cycle 1002 GPIO[13]=04ff0302
+cycle 1050 GPIO[14]=04ff0302
+cycle 1098 GPIO[15]=53e524d0
+PASS L1 hits=4 misses=4 writebacks=1
+PASS Edge SoC cycles=1120 stalls=362 models=2 bursts=4 scores=16
+edge/sim/system_tb.sv:76: $finish called at 11225000 (1ps)

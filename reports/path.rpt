@@ -1,0 +1,57 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: _87189_ (rising edge-triggered flip-flop clocked by core)
+Endpoint: eviction (output port clocked by core)
+Path Group: core
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock core (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 ^ _87189_/CK (DFF_X1)
+   0.08441    0.08441 ^ _87189_/Q (DFF_X1)
+   0.03861    0.12303 ^ _44066_/Z (BUF_X1)
+   0.06596    0.18898 ^ _44080_/Z (BUF_X1)
+   0.07466    0.26364 ^ _44081_/Z (BUF_X1)
+   0.06724    0.33088 ^ _44123_/Z (BUF_X1)
+   0.07140    0.40228 ^ _44128_/Z (BUF_X1)
+   0.07566    0.47794 ^ _44239_/Z (BUF_X1)
+   0.07791    0.55585 ^ _44288_/Z (BUF_X1)
+   0.02067    0.57653 v _45265_/ZN (AOI21_X1)
+   0.06721    0.64373 ^ _45267_/ZN (AOI211_X1)
+   0.02383    0.66756 v _45268_/ZN (OAI21_X1)
+   0.03659    0.70415 ^ _45269_/ZN (AOI21_X1)
+   0.01499    0.71914 v _45271_/ZN (NOR2_X1)
+   0.11652    0.83566 v _45283_/ZN (OR4_X1)
+   0.22580    1.06146 ^ _45630_/ZN (NOR4_X1)
+   0.06135    1.12281 v _47199_/ZN (OAI21_X1)
+   0.06903    1.19184 v _47285_/Z (BUF_X1)
+   0.05645    1.24829 v _47328_/Z (BUF_X1)
+   0.05215    1.30044 ^ _61607_/ZN (AOI211_X1)
+   0.01916    1.31960 v _61615_/ZN (AOI21_X1)
+   0.03258    1.35217 ^ _61616_/ZN (OAI211_X1)
+   0.02111    1.37328 v _61617_/ZN (NAND3_X1)
+   0.04043    1.41371 v _61656_/ZN (AND3_X1)
+   0.05819    1.47189 v _61657_/ZN (OR2_X1)
+   0.02362    1.49551 ^ _76566_/ZN (INV_X1)
+   0.00000    1.49551 ^ eviction (out)
+              1.49551   data arrival time
+
+  10.00000   10.00000   clock core (rise edge)
+   0.00000   10.00000   clock network delay (ideal)
+  -0.10000    9.90000   clock uncertainty
+   0.00000    9.90000   clock reconvergence pessimism
+  -0.50000    9.40000   output external delay
+              9.40000   data required time
+---------------------------------------------------------------
+              9.40000   data required time
+             -1.49551   data arrival time
+---------------------------------------------------------------
+              7.90449   slack (MET)
+
+

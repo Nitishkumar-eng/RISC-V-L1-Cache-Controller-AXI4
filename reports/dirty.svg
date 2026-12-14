@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 590">
+<rect width="1120" height="590" fill="#101c30"/>
+<g font-family="monospace" fill="#e9f3ff" font-size="15">
+<text x="24" y="34" font-size="21">RV32I dirty miss   /   Write back 0x80000000 before filling 0x80000400</text>
+<text x="24" y="65">Time (ns)</text>
+<path stroke="#2e425a" d="M150.00 80V571"/>
+<text x="166.79" y="65" text-anchor="middle">745</text>
+<path stroke="#2e425a" d="M183.57 80V571"/>
+<path stroke="#2e425a" d="M217.14 80V571"/>
+<text x="233.93" y="65" text-anchor="middle">765</text>
+<path stroke="#2e425a" d="M250.71 80V571"/>
+<path stroke="#2e425a" d="M284.29 80V571"/>
+<text x="301.07" y="65" text-anchor="middle">785</text>
+<path stroke="#2e425a" d="M317.86 80V571"/>
+<path stroke="#2e425a" d="M351.43 80V571"/>
+<text x="368.21" y="65" text-anchor="middle">805</text>
+<path stroke="#2e425a" d="M385.00 80V571"/>
+<path stroke="#2e425a" d="M418.57 80V571"/>
+<text x="435.36" y="65" text-anchor="middle">825</text>
+<path stroke="#2e425a" d="M452.14 80V571"/>
+<path stroke="#2e425a" d="M485.71 80V571"/>
+<text x="502.50" y="65" text-anchor="middle">845</text>
+<path stroke="#2e425a" d="M519.29 80V571"/>
+<path stroke="#2e425a" d="M552.86 80V571"/>
+<text x="569.64" y="65" text-anchor="middle">865</text>
+<path stroke="#2e425a" d="M586.43 80V571"/>
+<path stroke="#2e425a" d="M620.00 80V571"/>
+<text x="636.79" y="65" text-anchor="middle">885</text>
+<path stroke="#2e425a" d="M653.57 80V571"/>
+<path stroke="#2e425a" d="M687.14 80V571"/>
+<text x="703.93" y="65" text-anchor="middle">905</text>
+<path stroke="#2e425a" d="M720.71 80V571"/>
+<path stroke="#2e425a" d="M754.29 80V571"/>
+<text x="771.07" y="65" text-anchor="middle">925</text>
+<path stroke="#2e425a" d="M787.86 80V571"/>
+<path stroke="#2e425a" d="M821.43 80V571"/>
+<text x="838.21" y="65" text-anchor="middle">945</text>
+<path stroke="#2e425a" d="M855.00 80V571"/>
+<path stroke="#2e425a" d="M888.57 80V571"/>
+<text x="905.36" y="65" text-anchor="middle">965</text>
+<path stroke="#2e425a" d="M922.14 80V571"/>
+<path stroke="#2e425a" d="M955.71 80V571"/>
+<text x="972.50" y="65" text-anchor="middle">985</text>
+<path stroke="#2e425a" d="M989.29 80V571"/>
+<path stroke="#2e425a" d="M1022.86 80V571"/>
+<text x="1039.64" y="65" text-anchor="middle">1005</text>
+<path stroke="#2e425a" d="M1056.43 80V571"/>
+<text x="24" y="104">EVICTION</text>
+<path d="M150 106H183.57V89H217.14V106H1090" stroke="#ffc786" stroke-width="2" fill="none"/>
+<text x="24" y="136">AWVALID</text>
+<path d="M150 138H217.14V121H284.29V138H1090" stroke="#ffc786" stroke-width="2" fill="none"/>
+<text x="24" y="168">AWREADY</text>
+<path d="M150 153H217.14V170H250.71V153H284.29V170H620.00V153H653.57V170H754.29V153H787.86V170H821.43V153H989.29V170H1022.86V153H1090" stroke="#ffc786" stroke-width="2" fill="none"/>
+<text x="24" y="200">WVALID</text>
+<path d="M150 202H217.14V185H452.14V202H1090" stroke="#ffc786" stroke-width="2" fill="none"/>
+<text x="24" y="232">WREADY</text>
+<path d="M150 234H183.57V217H250.71V234H284.29V217H351.43V234H418.57V217H452.14V234H552.86V217H586.43V234H653.57V217H687.14V234H787.86V217H821.43V234H855.00V217H1022.86V234H1056.43V217H1090" stroke="#ffc786" stroke-width="2" fill="none"/>
+<text x="24" y="264">WLAST</text>
+<path d="M150 249H217.14V266H351.43V249H552.86V266H955.71V249H1090" stroke="#ffc786" stroke-width="2" fill="none"/>
+<text x="24" y="296">BVALID</text>
+<path d="M150 298H519.29V281H552.86V298H1090" stroke="#ffc786" stroke-width="2" fill="none"/>
+<text x="24" y="328">BREADY</text>
+<path d="M150 330H452.14V313H552.86V330H1090" stroke="#ffc786" stroke-width="2" fill="none"/>
+<text x="24" y="360">ARVALID</text>
+<path d="M150 362H552.86V345H620.00V362H1090" stroke="#64e2c8" stroke-width="2" fill="none"/>
+<text x="24" y="392">ARREADY</text>
+<path d="M150 377H183.57V394H217.14V377H284.29V394H351.43V377H418.57V394H485.71V377H519.29V394H586.43V377H620.00V394H1022.86V377H1056.43V394H1090" stroke="#64e2c8" stroke-width="2" fill="none"/>
+<text x="24" y="424">RVALID</text>
+<path d="M150 426H720.71V409H754.29V426H855.00V409H888.57V426H922.14V409H955.71V426H989.29V409H1022.86V426H1090" stroke="#64e2c8" stroke-width="2" fill="none"/>
+<text x="24" y="456">RREADY</text>
+<path d="M150 458H620.00V441H1022.86V458H1090" stroke="#64e2c8" stroke-width="2" fill="none"/>
+<text x="24" y="488">RLAST</text>
+<path d="M150 490H955.71V473H1022.86V490H1090" stroke="#64e2c8" stroke-width="2" fill="none"/>
+<text x="24" y="520">REFILL</text>
+<path d="M150 522H1022.86V505H1056.43V522H1090" stroke="#9fcaff" stroke-width="2" fill="none"/>
+<text x="24" y="552">READY</text>
+<path d="M150 554H1056.43V537H1090" stroke="#9fcaff" stroke-width="2" fill="none"/>
+</g></svg>
