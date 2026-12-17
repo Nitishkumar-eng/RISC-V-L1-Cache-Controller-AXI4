@@ -1,8 +1,11 @@
-# Configurable RISC-V L1 data cache with AXI4 memory
+# ![Configurable RISC-V L1 data cache with AXI4 memory · 85,616 requests checked](docs/overview.svg)
 
-[![L1 verification and placement](https://github.com/Nitishkumar-eng/RISC-V-L1-Cache-Controller-AXI4/actions/workflows/cache.yml/badge.svg?branch=main)](https://github.com/Nitishkumar-eng/RISC-V-L1-Cache-Controller-AXI4/actions/workflows/cache.yml) [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![L1 verification and placement](https://github.com/Nitishkumar-eng/RISC-V-L1-Cache-Controller-AXI4/actions/workflows/cache.yml/badge.svg?branch=main)](https://github.com/Nitishkumar-eng/RISC-V-L1-Cache-Controller-AXI4/actions/workflows/cache.yml) [![MIT](https://img.shields.io/badge/license-MIT-087f70)](LICENSE)
 
-[Controller RTL](rtl/l1_cache.sv) · [Edge SoC](edge/edge_soc.sv) · [Python oracle](tb/model.py) · [UVM](tb/uvm.sv) · [48 configurations](reports/matrix.csv) · [CI runs](https://github.com/Nitishkumar-eng/RISC-V-L1-Cache-Controller-AXI4/actions)
+**[Compare capacity, associativity and write policy across 48 configurations](reports/matrix.csv)**  
+[DMA contract](#processor-and-dma-contract) · [Run locally](#reproduce) · [Engineering portfolio](https://github.com/Nitishkumar-eng)
+
+[Controller RTL](rtl/l1_cache.sv) · [Edge SoC](edge/edge_soc.sv) · [Python oracle](tb/model.py) · [UVM](tb/uvm.sv) · [48 configurations](reports/matrix.csv)
 
 This standalone repository includes the [RV32I processor and Edge AI integration](edge/) from the [processor project](https://github.com/Nitishkumar-eng/RISC-V-Dynamic-Branch-Prediction/tree/8c5d087a7eb6318a4fbafa5c4f3302435b65856a). No second checkout is required for simulation. Run **`make test`** to reproduce the configuration matrix, SoC checks and waveform.
 
